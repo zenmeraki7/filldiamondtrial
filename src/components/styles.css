@@ -1,0 +1,15 @@
+.names{
+    font-family: 'Ibm Plex Mono', monospace;
+    font-size: 1.5rem;
+}
+.sub-header{
+    padding-top: 0;
+    background-color: #080808;
+}
+.navbg{
+    background-color: #080808;
+    
+}
+.headname{
+    color:  #d4af37;
+}

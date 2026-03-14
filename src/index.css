@@ -1,0 +1,15 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+p{
+  font-family: 'nunito', sans-serif;
+}
+h1, h2, h3, h4, h5, h6{
+  font-family: 'fraunces', serif;
+}
+.Navbar{
+ font-family:'Ibm Plex Mono', monospace;
+}
+.
