@@ -84,7 +84,7 @@ function Category() {
         @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
 
         .cat-section {
-          background: #080808;
+          background: #fdfcf8;
           padding: clamp(60px, 8vw, 110px) clamp(20px, 5vw, 80px);
           overflow: hidden;
         }
@@ -109,17 +109,17 @@ function Category() {
           font-family: 'Cormorant Garamond', serif;
           font-size: clamp(32px, 4vw, 56px);
           font-weight: 300;
-          color: #f5f0e8;
+          color: #1a1a1a;
           line-height: 1.1;
           margin: 0 auto 16px;
         }
 
-        .cat-heading em { font-style: italic; color: #d4af37; }
+        .cat-heading em { font-style: italic; color: #d4af37;}
 
         .cat-subtext {
           font-family: 'Montserrat', sans-serif;
           font-size: clamp(12px, 1vw, 14px);
-          color: rgba(255,255,255,0.4);
+          color: rgba(0,0,0,0.45);
           font-weight: 300;
           letter-spacing: 0.5px;
           max-width: 480px;
@@ -133,6 +133,7 @@ function Category() {
           display: grid;
           grid-template-columns: repeat(4, 1fr);
           gap: clamp(12px, 1.5vw, 22px);
+          border-radius: 10px;
         }
 
         @media (max-width: 1100px) {
@@ -152,6 +153,7 @@ function Category() {
           display: flex;
           flex-direction: column;
           min-width: 0;
+          border-radius: 10px;
         }
 
         .cat-img-wrap {
@@ -160,6 +162,7 @@ function Category() {
           height: clamp(200px, 22vw, 340px);
           overflow: hidden;
           flex-shrink: 0;
+          border-radius: 10px;
         }
 
         .cat-img-wrap img {
@@ -242,9 +245,9 @@ function Category() {
         .cat-card:hover .cat-img-name { transform: translateY(-3px); }
 
         .cat-info {
-          background: #111;
+          background: #fff;
           padding: clamp(14px, 1.5vw, 20px);
-          border: 1px solid rgba(255,255,255,0.05);
+          border: 1px solid rgba(0,0,0,0.07);
           border-top: none;
           flex: 1;
           display: flex;
@@ -259,14 +262,14 @@ function Category() {
           font-family: 'Montserrat', sans-serif;
           font-size: clamp(10px, 0.85vw, 12px);
           line-height: 1.8;
-          color: rgba(255,255,255,0.45);
+          color: rgba(0, 0, 0, 0.75);
           font-weight: 300;
           margin: 0;
         }
 
         .cat-stats {
           display: flex;
-          border-top: 1px solid rgba(255,255,255,0.06);
+          border-top: 1px solid rgba(0,0,0,0.06);
           padding-top: 12px;
         }
 
@@ -299,7 +302,7 @@ function Category() {
           font-size: 8px;
           letter-spacing: 2px;
           text-transform: uppercase;
-          color: rgba(255,255,255,0.3);
+          color: rgba(0,0,0,0.35);
           font-weight: 400;
           display: block;
         }
@@ -310,7 +313,7 @@ function Category() {
           justify-content: space-between;
           background: transparent;
           border: none;
-          border-top: 1px solid rgba(255,255,255,0.06);
+         border-top: 1px solid rgba(0,0,0,0.06);
           padding: 12px 0 0;
           cursor: pointer;
           width: 100%;

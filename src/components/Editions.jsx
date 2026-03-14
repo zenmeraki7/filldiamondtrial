@@ -62,7 +62,7 @@ function Editions() {
         @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
 
         .ed-section {
-          background: #060606;
+          background: #f7f4ef;
           padding: clamp(60px, 8vw, 110px) clamp(20px, 5vw, 80px);
           overflow: hidden;
         }
@@ -92,7 +92,7 @@ function Editions() {
           font-family: 'Cormorant Garamond', serif;
           font-size: clamp(32px, 4vw, 58px);
           font-weight: 300;
-          color: #f5f0e8;
+          color: #1a1a1a;
           line-height: 1.1;
           margin: 0;
         }
@@ -100,6 +100,7 @@ function Editions() {
         .ed-title em {
           font-style: italic;
           color: #d4af37;
+
         }
 
         .ed-view-all {
@@ -107,7 +108,7 @@ function Editions() {
           font-size: 11px;
           letter-spacing: 3px;
           text-transform: uppercase;
-          color: rgba(255,255,255,0.35);
+          color: rgba(0,0,0,0.35);
           background: none;
           border: none;
           cursor: pointer;
@@ -162,19 +163,14 @@ function Editions() {
 
         .ed-card:hover img {
           transform: scale(1.08);
-          filter: brightness(0.35) saturate(0.6);
+          filter: brightness(0.75) saturate(0.85);
         }
 
         /* base gradient */
         .ed-card-overlay {
           position: absolute;
           inset: 0;
-          background: linear-gradient(
-            to top,
-            rgba(0,0,0,0.88) 0%,
-            rgba(0,0,0,0.3) 50%,
-            transparent 100%
-          );
+          background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.2) 50%, transparent 100%);
           transition: opacity 0.5s ease;
         }
 

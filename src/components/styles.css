@@ -1,15 +1,20 @@
-.names{
-    font-family: 'Ibm Plex Mono', monospace;
-    font-size: 1.5rem;
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
+
+* { box-sizing: border-box; }
+
+.navbg {
+  background-color: #ffffff;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 2px 20px rgba(0,0,0,0.06);
 }
-.sub-header{
-    padding-top: 0;
-    background-color: #080808;
+
+.sub-header {
+  background-color: #faf8f5;
+  border-bottom: 1px solid rgba(212,175,55,0.2);
+  padding-top: 0;
 }
-.navbg{
-    background-color: #080808;
-    
-}
-.headname{
-    color:  #d4af37;
+
+.names {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
 }

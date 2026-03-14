@@ -45,7 +45,7 @@ function Filldiamonds() {
         @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
 
         .fd-section {
-          background: #080808;
+          background: #fdfcf8;
           padding: clamp(60px, 8vw, 110px) clamp(20px, 5vw, 80px);
           overflow: hidden;
         }
@@ -76,6 +76,7 @@ function Filldiamonds() {
           grid-template-rows: 1fr 1fr;
           gap: clamp(8px, 1.2vw, 16px);
           aspect-ratio: 1 / 1;
+          
         }
 
         .fd-img-wrap {
@@ -83,6 +84,7 @@ function Filldiamonds() {
           overflow: hidden;
           border-radius: 2px;
           cursor: pointer;
+          border-radius: 10px;
         }
 
         .fd-img-wrap:first-child {
@@ -96,7 +98,7 @@ function Filldiamonds() {
           display: block;
           transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94),
                       filter 0.5s ease;
-          filter: brightness(0.75) saturate(0.9);
+          filter: brightness(0.92) saturate(0.95);
         }
 
         .fd-img-wrap:hover img {
@@ -154,14 +156,14 @@ function Filldiamonds() {
           font-size: clamp(34px, 4.5vw, 64px);
           font-weight: 300;
           line-height: 1.1;
-          color: #f5f0e8;
+          color: #1a1a1a;
           margin-bottom: 0;
           letter-spacing: -0.5px;
         }
 
         .fd-heading em {
           font-style: italic;
-          color: #d4af37;
+         color: #d4af37;
         }
 
         .fd-divider {
@@ -175,7 +177,7 @@ function Filldiamonds() {
           font-family: 'Montserrat', sans-serif;
           font-size: clamp(13px, 1.1vw, 15px);
           line-height: 1.85;
-          color: rgba(255,255,255,0.5);
+         color: rgba(0,0,0,0.5);
           font-weight: 300;
           margin-bottom: 32px;
           max-width: 420px;
@@ -207,14 +209,14 @@ function Filldiamonds() {
           font-size: 10px;
           letter-spacing: 2px;
           text-transform: uppercase;
-          color: rgba(255,255,255,0.4);
+          color: rgba(0,0,0,0.4);
           font-weight: 400;
         }
 
         .fd-feat-sep {
           width: 1px;
           height: 48px;
-          background: rgba(255,255,255,0.1);
+          background: rgba(0,0,0,0.1);
           align-self: center;
         }
 
